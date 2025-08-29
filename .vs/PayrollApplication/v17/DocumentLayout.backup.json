@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Harshida\\PMS\\PayrollApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|e:\\harshida\\pms\\payrollapplication\\webapplication\\payroll.webapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|solutionrelative:webapplication\\payroll.webapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|e:\\harshida\\pms\\payrollapplication\\webapplication\\payroll.webapp\\wwwroot\\application\\js\\user\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|solutionrelative:webapplication\\payroll.webapp\\wwwroot\\application\\js\\user\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF6F94D-D581-45DC-9451-1FBC19958744}|Microservices\\UserService\\UserService.DAL\\UserService.DAL.csproj|e:\\harshida\\pms\\payrollapplication\\microservices\\userservice\\userservice.dal\\service\\userservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF6F94D-D581-45DC-9451-1FBC19958744}|Microservices\\UserService\\UserService.DAL\\UserService.DAL.csproj|solutionrelative:microservices\\userservice\\userservice.dal\\service\\userservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C8509E2-AC92-495E-922B-8C8CC713586E}|Microservices\\UserService\\UserService.API\\UserService.API.csproj|e:\\harshida\\pms\\payrollapplication\\microservices\\userservice\\userservice.api\\controllers\\userapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C8509E2-AC92-495E-922B-8C8CC713586E}|Microservices\\UserService\\UserService.API\\UserService.API.csproj|solutionrelative:microservices\\userservice\\userservice.api\\controllers\\userapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|e:\\harshida\\pms\\payrollapplication\\webapplication\\payroll.webapp\\views\\user\\addrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|solutionrelative:webapplication\\payroll.webapp\\views\\user\\addrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|e:\\harshida\\pms\\payrollapplication\\webapplication\\payroll.webapp\\wwwroot\\application\\js\\common\\userdropdown.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|solutionrelative:webapplication\\payroll.webapp\\wwwroot\\application\\js\\common\\userdropdown.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|e:\\harshida\\pms\\payrollapplication\\webapplication\\payroll.webapp\\helpers\\restapimasterservicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|solutionrelative:webapplication\\payroll.webapp\\helpers\\restapimasterservicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|e:\\harshida\\pms\\payrollapplication\\webapplication\\payroll.webapp\\controllers\\dropdowncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD0D890F-50C1-4A5D-8A07-B4072C6FFA4E}|WebApplication\\Payroll.WebApp\\Payroll.WebApp.csproj|solutionrelative:webapplication\\payroll.webapp\\controllers\\dropdowncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "userdropdown.js",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\common\\userdropdown.js",
+              "RelativeDocumentMoniker": "WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\common\\userdropdown.js",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\common\\userdropdown.js",
+              "RelativeToolTip": "WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\common\\userdropdown.js",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T06:26:58.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestApiMasterServiceHelper.cs",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Helpers\\RestApiMasterServiceHelper.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Payroll.WebApp\\Helpers\\RestApiMasterServiceHelper.cs",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Helpers\\RestApiMasterServiceHelper.cs",
+              "RelativeToolTip": "WebApplication\\Payroll.WebApp\\Helpers\\RestApiMasterServiceHelper.cs",
+              "ViewState": "AgIAAPAEAAAAAAAAAAAswPkEAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:49:53.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DropDownController.cs",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Controllers\\DropDownController.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Payroll.WebApp\\Controllers\\DropDownController.cs",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Controllers\\DropDownController.cs",
+              "RelativeToolTip": "WebApplication\\Payroll.WebApp\\Controllers\\DropDownController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAIAwwIkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:49:53.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserApiController.cs",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\Microservices\\UserService\\UserService.API\\Controllers\\UserApiController.cs",
+              "RelativeDocumentMoniker": "Microservices\\UserService\\UserService.API\\Controllers\\UserApiController.cs",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\Microservices\\UserService\\UserService.API\\Controllers\\UserApiController.cs",
+              "RelativeToolTip": "Microservices\\UserService\\UserService.API\\Controllers\\UserApiController.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAwwA0BAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:49:54.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserServiceRepository.cs",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\Microservices\\UserService\\UserService.DAL\\Service\\UserServiceRepository.cs",
+              "RelativeDocumentMoniker": "Microservices\\UserService\\UserService.DAL\\Service\\UserServiceRepository.cs",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\Microservices\\UserService\\UserService.DAL\\Service\\UserServiceRepository.cs",
+              "RelativeToolTip": "Microservices\\UserService\\UserService.DAL\\Service\\UserServiceRepository.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAwwAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:49:54.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Payroll.WebApp\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebApplication\\Payroll.WebApp\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAMIBAAAAAAAAAAAswMwBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:47:54.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "user.js",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\user\\user.js",
+              "RelativeDocumentMoniker": "WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\user\\user.js",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\user\\user.js",
+              "RelativeToolTip": "WebApplication\\Payroll.WebApp\\wwwroot\\application\\js\\user\\user.js",
+              "ViewState": "AgIAAJsCAAAAAAAAAAAWwKACAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T05:37:44.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddRecord.cshtml",
+              "DocumentMoniker": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Views\\User\\AddRecord.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Payroll.WebApp\\Views\\User\\AddRecord.cshtml",
+              "ToolTip": "E:\\Harshida\\PMS\\PayrollApplication\\WebApplication\\Payroll.WebApp\\Views\\User\\AddRecord.cshtml",
+              "RelativeToolTip": "WebApplication\\Payroll.WebApp\\Views\\User\\AddRecord.cshtml",
+              "ViewState": "AgIAAFUBAAAAAAAAAAAAAGsBAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T05:35:26.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\bin\Debug\net8.0\RoleService.BAL.deps.json
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\bin\Debug\net8.0\RoleService.BAL.dll
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\bin\Debug\net8.0\RoleService.BAL.pdb
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.AssemblyInfoInputs.cache
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.AssemblyInfo.cs
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.csproj.CoreCompileInputs.cache
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.sourcelink.json
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.dll
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\refint\RoleService.BAL.dll
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\RoleService.BAL.pdb
+E:\Harshida\PMS\PayrollApplication\RoleService.BAL\obj\Debug\net8.0\ref\RoleService.BAL.dll

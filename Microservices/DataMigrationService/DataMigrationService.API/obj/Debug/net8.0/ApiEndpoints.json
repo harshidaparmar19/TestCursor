@@ -1,0 +1,919 @@
+[
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.CompanyCorrespondanceMasterApiController",
+    "Method": "GetCompanyCorrespondanceMasterById",
+    "RelativePath": "api/getcompanycorrespondancemasterbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.CompanyMasterApiController",
+    "Method": "GetCompanyMasterById",
+    "RelativePath": "api/getcompanymasterbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractMasterApiController",
+    "Method": "GetContractMasterById",
+    "RelativePath": "api/getcontractmasterbyid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contract_Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "contract_Code",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractorDocumentMasterApiController",
+    "Method": "GetContractorDocumentMasterById",
+    "RelativePath": "api/getcontractordocumentmasterbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractorStageControllerApiController",
+    "Method": "GetContractorStageByLogId",
+    "RelativePath": "api/getcontractorstagebylogid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractTypeMasterApiController",
+    "Method": "GetContractTypeMasterById",
+    "RelativePath": "api/getcontracttypemasterbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.DepartmentLocationStageApiController",
+    "Method": "GetDepartmentlocationStageByLogId",
+    "RelativePath": "api/getdepartmentlocationstagebylogid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.DepartmentStageApiController",
+    "Method": "GetDepartmentStageById",
+    "RelativePath": "api/getdepartmentstagebyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityBankFinanceApiController",
+    "Method": "GetEntityBankByLogId",
+    "RelativePath": "api/getentitybankbylogid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityDocumentsApiController",
+    "Method": "GetEntityDocumentsByLogId",
+    "RelativePath": "api/getentitydocumentsbylogid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityInsuranceApiController",
+    "Method": "GetEntityInsuranceByLogId",
+    "RelativePath": "api/getentityinsurancebylogid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityMasterApiController",
+    "Method": "GetEntityMasterByLogId",
+    "RelativePath": "api/getentitymasgterbylogid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityMasterMapSubsidiaryApiController",
+    "Method": "GetEntityMasterMapSubsidiaryById",
+    "RelativePath": "api/getentitymasgtermapsubsidiarybyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "CompanyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.MapWorkOrderContractorAPiController",
+    "Method": "GetMapWorkOrderContractorById",
+    "RelativePath": "api/getmapworkordercontractorbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ServiceImportMasterApiController",
+    "Method": "GetReturnedData",
+    "RelativePath": "api/GetReturnedData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serviceId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ServiceImportMasterApiController",
+    "Method": "GetServiceImportMasterById",
+    "RelativePath": "api/getserviceimportmasterbyid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceType",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Service_Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "IsActive",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ServiceImportMasterApiController",
+    "Method": "GetServiceMasterById",
+    "RelativePath": "api/getservicemasterbyModuleId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ModuleId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ServiceImportMasterApiController",
+    "Method": "GetData",
+    "RelativePath": "api/GetSesrviceWiseList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serviceName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.SubsidiaryStageApiController",
+    "Method": "GetSubsidiaryStageAsync",
+    "RelativePath": "api/GetSubsidiaryStage/{logId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.WorkOrderMasterApiController",
+    "Method": "GetWorkOrderById",
+    "RelativePath": "api/getworkorderbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ServiceImportMasterApiController",
+    "Method": "postapprovaldatastagingtoFinal",
+    "RelativePath": "api/postapprovaldatastagingtoFinal",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DataMigrationService.BAL.Models.ServiceMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.CompanyCorrespondanceMasterApiController",
+    "Method": "PostCompanyCorrespondanceMaster",
+    "RelativePath": "api/postcompanycorrespondancemaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyCorrespondanceMaster",
+        "Type": "DataMigrationService.BAL.Models.CompanyCorrespondanceMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.CompanyMasterApiController",
+    "Method": "PostCompanyMaster",
+    "RelativePath": "api/postcompanymaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyMaster",
+        "Type": "DataMigrationService.BAL.Models.CompanyMasterDataMigration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractMasterApiController",
+    "Method": "PostContractMaster",
+    "RelativePath": "api/postcontractmaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contractMaster",
+        "Type": "DataMigrationService.BAL.Models.ContractMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractorDocumentMasterApiController",
+    "Method": "PostContractorDocumentMaster",
+    "RelativePath": "api/postcontractordocumentmaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contractDocumentMaster",
+        "Type": "DataMigrationService.BAL.Models.ContractorDocumentMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractorStageControllerApiController",
+    "Method": "PostContractorStage",
+    "RelativePath": "api/postcontractorstage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contractorStage",
+        "Type": "DataMigrationService.BAL.Models.ContractorStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractTypeMasterApiController",
+    "Method": "PostContractTypeMaster",
+    "RelativePath": "api/postcontracttypemaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contractTypeMaster",
+        "Type": "DataMigrationService.BAL.Models.ContractTypeMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.DepartmentLocationStageApiController",
+    "Method": "PostDepartmentLocationStage",
+    "RelativePath": "api/postdepartmentlocationstage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "departmentLocationStage",
+        "Type": "DataMigrationService.BAL.Models.DepartmentLocationStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.DepartmentStageApiController",
+    "Method": "PostDepartmentStage",
+    "RelativePath": "api/postdepartmentstage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "departmentStage",
+        "Type": "DataMigrationService.BAL.Models.DepartmentStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityBankFinanceApiController",
+    "Method": "PostEntityBankFinance",
+    "RelativePath": "api/postentitybankfinance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityBankFinance",
+        "Type": "DataMigrationService.BAL.Models.EntityBankFinance",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityDocumentsApiController",
+    "Method": "PostEntityDocuments",
+    "RelativePath": "api/postentitydocuments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityDocuments",
+        "Type": "DataMigrationService.BAL.Models.EntityDocuments",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityInsuranceApiController",
+    "Method": "PostEntityInsurance",
+    "RelativePath": "api/postentityinsurance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityInsurance",
+        "Type": "DataMigrationService.BAL.Models.EntityInsurance",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityMasterApiController",
+    "Method": "PostEntityMaster",
+    "RelativePath": "api/postentitymaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityMaster",
+        "Type": "DataMigrationService.BAL.Models.EntityMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityMasterMapSubsidiaryApiController",
+    "Method": "PostEntityMasterMapSubsidiary",
+    "RelativePath": "api/postentitymastermapsubsidiary",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityMastermapSubsidiary",
+        "Type": "DataMigrationService.BAL.Models.EntityMasterMapSubsidiary",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.MapWorkOrderContractorAPiController",
+    "Method": "PostMapWorkOrderContractor",
+    "RelativePath": "api/postmapworkordercontractor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mapWorkOrderContractor",
+        "Type": "DataMigrationService.BAL.Models.MapWorkOrderContractor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.SubsidiaryStageApiController",
+    "Method": "PostSubsidiaryMaster",
+    "RelativePath": "api/postsubsidiarymaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "subsidiaryStageMaster",
+        "Type": "DataMigrationService.BAL.Models.SubsidiaryStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.SubsidiaryStageApiController",
+    "Method": "PostSubsidiaryStage",
+    "RelativePath": "api/postsubsidiarystage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "subsidiaryStageMaster",
+        "Type": "DataMigrationService.BAL.Models.SubsidiaryStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.WorkOrderMasterApiController",
+    "Method": "PostWorkOrderMaster",
+    "RelativePath": "api/postworkordermaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workOrderMaster",
+        "Type": "DataMigrationService.BAL.Models.WorkOrderMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ServiceImportMasterApiController",
+    "Method": "putapprovaldatareturnstatus",
+    "RelativePath": "api/putapprovaldatareturnstatus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DataMigrationService.BAL.Models.ServiceMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.CompanyCorrespondanceMasterApiController",
+    "Method": "PutCompanyCorrespondanceMaster",
+    "RelativePath": "api/updatecompanycorrespondancemaster/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "companyCorrespondanceMaster",
+        "Type": "DataMigrationService.BAL.Models.CompanyCorrespondanceMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.CompanyMasterApiController",
+    "Method": "PutCompanyMaster",
+    "RelativePath": "api/updatecompanymaster/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "companyMaster",
+        "Type": "DataMigrationService.BAL.Models.CompanyMasterDataMigration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractorDocumentMasterApiController",
+    "Method": "PutContractorDocumentPathMaster",
+    "RelativePath": "api/updatecontractordocumentpathmaster/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "contractDocumentMaster",
+        "Type": "DataMigrationService.BAL.Models.ContractDocumentFTP",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.ContractorStageControllerApiController",
+    "Method": "updateContractorStage",
+    "RelativePath": "api/updatecontractorstage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "contractorStage",
+        "Type": "DataMigrationService.BAL.Models.ContractorStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.DepartmentLocationStageApiController",
+    "Method": "updateDepartmentLocationStage",
+    "RelativePath": "api/updatedepartmentlocationstage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "departmentLocationStage",
+        "Type": "DataMigrationService.BAL.Models.DepartmentLocationStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.DepartmentStageApiController",
+    "Method": "PutDepartmentStage",
+    "RelativePath": "api/updatedepartmentstage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "departmentStage",
+        "Type": "DataMigrationService.BAL.Models.DepartmentStage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityBankFinanceApiController",
+    "Method": "updateEntityBankStage",
+    "RelativePath": "api/updateentitybankstage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "entityBankFinanceVerified",
+        "Type": "DataMigrationService.BAL.Models.EntityBankFinanceVerified",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityDocumentsApiController",
+    "Method": "updateEntityDocumentStage",
+    "RelativePath": "api/updateentityDocumentstage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "entityDocumentsVerified",
+        "Type": "DataMigrationService.BAL.Models.EntityDocumentsVerified",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityInsuranceApiController",
+    "Method": "updateEntityInsuranceStage",
+    "RelativePath": "api/updateentityinsurancetage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "entityInsuranceVerified",
+        "Type": "DataMigrationService.BAL.Models.EntityInsuranceVerified",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.EntityMasterApiController",
+    "Method": "updateEntityMasterStage",
+    "RelativePath": "api/updateentitymasterstage/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "entityMasterVerified",
+        "Type": "DataMigrationService.BAL.Models.EntityMasterVerified",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.MapWorkOrderContractorAPiController",
+    "Method": "PutMapWorkOrderContractor",
+    "RelativePath": "api/updatemapworkordercontractor/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "mapWorkOrderContractor",
+        "Type": "DataMigrationService.BAL.Models.MapWorkOrderContractor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.WorkOrderMasterApiController",
+    "Method": "PutWorkOrderMaster",
+    "RelativePath": "api/updateworkordermaster/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "workOrderMaster",
+        "Type": "DataMigrationService.BAL.Models.WorkOrderMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DataMigrationService.API.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[DataMigrationService.API.WeatherForecast, DataMigrationService.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

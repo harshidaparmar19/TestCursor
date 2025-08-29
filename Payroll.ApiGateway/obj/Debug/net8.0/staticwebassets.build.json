@@ -1,0 +1,23 @@
+{
+  "Version": 1,
+  "Hash": "wAiOatFLN5SP3az6leAlm08gLvBFVwnz39m7cgCVlHs=",
+  "Source": "Payroll.ApiGateway",
+  "BasePath": "_content/Payroll.ApiGateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "E:\\Harshida\\PMS\\PayrollApplication\\CommonLibrary\\Payroll.Common\\Payroll.Common.csproj",
+      "Version": 2,
+      "Source": "Payroll.Common",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
